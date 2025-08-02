@@ -1,0 +1,27 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@formkit/nuxt": "^1.6.9",
+    "@prisma/nuxt": "^0.3.0",
+    "@tailwindcss/vite": "^4.1.11",
+    "@vueuse/core": "^13.6.0",
+    "moment": "^2.30.1",
+    "notivue": "^2.4.5",
+    "nuxt": "^4.0.1",
+    "tailwindcss": "^4.1.11",
+    "vue": "^3.5.17",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "naive-ui": "^2.42.0"
+  }
+}

@@ -1,0 +1,36 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../node_modules/@prisma/client/.prisma/client"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model Registration {
+  id                Int      @id @default(autoincrement())
+  flight_date       String
+  passenger_adult   Int
+  passenger_child   Int
+  flight_type       String
+  optional_service  String[]
+  promo_code        String
+  contact_firstname String
+  contact_lastname  String
+  contact_email     String
+  contact_phone     String
+  contact_social    String
+  customers         Json
+  customers_child   Json
+  remark            String
+  create_at         DateTime @default(now())
+  is_confirm        Boolean? @default(false)
+}
